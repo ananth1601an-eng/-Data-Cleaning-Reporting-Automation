@@ -1,0 +1,19 @@
+
+DATA CLEANING REPORT
+====================
+
+Total Records: 7
+
+Average Age: 29.43
+
+Average Salary: 46734.69
+
+Missing Values Remaining:
+ID        0
+Name      0
+Age       0
+Salary    0
+dtype: int64
+
+Duplicate Records Remaining:
+0
